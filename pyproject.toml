@@ -12,9 +12,7 @@ name = "pytmatrix"
 description = "T-matrix scattering computations"
 readme = "README.md"
 license = "MIT"
-license-files = ["LICENSE"]
-
-
+license-files = ["LICENSE"] # maybe remove before publish to pypi
 classifiers = [
 	"Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
